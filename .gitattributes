@@ -1,0 +1,6 @@
+# Windows checkouts would otherwise get CRLF, which breaks shell scripts in Linux containers.
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.png binary
+*.xlsx binary
+*.pbix binary

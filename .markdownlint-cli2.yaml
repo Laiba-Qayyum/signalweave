@@ -1,0 +1,8 @@
+config:
+  # Long lines are fine in prose and tables.
+  MD013: false
+  # A changelog repeats headings such as "Added" under each release.
+  MD024:
+    siblings_only: true
+  # The pull request template starts at the second heading level because GitHub shows the title.
+  MD041: false

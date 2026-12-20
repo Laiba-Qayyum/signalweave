@@ -1,0 +1,69 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+appsettings.*.local.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Airflow runtime files
+airflow.db
+airflow.cfg
+logs/
+
+# Node
+node_modules/
+dist/
+build/
+coverage/
+
+# .NET
+bin/
+obj/
+TestResults/
+*.user
+.vs/
+
+# Terraform: state can contain secrets. The provider lock file is committed on purpose.
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!example.tfvars
+*.tfplan
+
+# VM images and installers
+*.ova
+*.ovf
+*.vmdk
+*.vdi
+*.vhd
+*.vhdx
+*.qcow2
+*.iso
+
+# Logs and dumps. Small recorded samples that prove a detection rule fires are kept.
+*.log
+*.evtx
+*.pcap
+*.pcapng
+*.dump
+!detections/**/samples/*.log
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
