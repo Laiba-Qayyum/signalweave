@@ -2,9 +2,46 @@
 .env
 .env.*
 !.env.example
+*.env
 *.pem
 *.key
 *.pfx
+*.p12
+*.jks
+*.ppk
+id_rsa*
+id_ed25519*
+id_ecdsa*
+credentials*.json
+service-account*.json
+secrets.yml
+secrets.yaml
+kubeconfig*
+.kube/
+.aws/
+.azure/
+.terraformrc
+terraform.rc
+
+# Personal files and local tool settings
+private/
+*.pdf
+*.doc
+*.docx
+~$*
+.claude/
+CLAUDE.local.md
+
+# Databases, backups and raw lab exports. Only small, reviewed samples belong in git.
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.sql.gz
+*.dmp
+data/raw/
+lab-exports/
+.vagrant/
 appsettings.*.local.json
 
 # Python
